@@ -1,0 +1,209 @@
+/* 澄析 Chengxi Analytics · 设计令牌
+ * 与 ../tokens/tokens.json 一一对应（变量前缀 --cx-）。
+ * 修改顺序：tokens.json → tokens.css → verify.py。
+ */
+
+:root {
+  /* color.light */
+  --cx-color-bg: #F6F3EC;
+  --cx-color-surface: #FFFFFF;
+  --cx-color-surface-alt: #EDF1EA;
+  --cx-color-ink: #1C2A24;
+  --cx-color-ink-soft: #44544C;
+  --cx-color-muted: #56675E;
+  --cx-color-line: #DADFD7;
+  --cx-color-line-strong: #BCC8BF;
+  --cx-color-brand: #1B6B52;
+  --cx-color-brand-solid: #1B5E48;
+  --cx-color-brand-hover: #164C3A;
+  --cx-color-brand-soft: #E3EFE8;
+  --cx-color-brand-deep: #143D2F;
+  --cx-color-on-brand: #FFFFFF;
+  --cx-color-on-brand-deep: #F3F8F4;
+  --cx-color-on-brand-deep-muted: #B8CEC1;
+  --cx-color-accent: #E9A13B;
+  --cx-color-accent-hover: #F2B255;
+  --cx-color-on-accent: #2B1C05;
+  --cx-color-danger: #B23A2A;
+  --cx-color-danger-bg: #FBEAE6;
+  --cx-color-focus: #1F5FD0;
+
+  /* typography.fontFamily */
+  --cx-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --cx-font-mono: "SF Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* typography.scaleDesktop */
+  --cx-fs-display: 56px;
+  --cx-lh-display: 64px;
+  --cx-fw-display: 700;
+  --cx-ls-display: -0.02em;
+  --cx-fs-h2: 32px;
+  --cx-lh-h2: 40px;
+  --cx-fw-h2: 700;
+  --cx-ls-h2: -0.01em;
+  --cx-fs-h3: 20px;
+  --cx-lh-h3: 28px;
+  --cx-fw-h3: 600;
+  --cx-ls-h3: 0;
+  --cx-fs-price: 48px;
+  --cx-lh-price: 56px;
+  --cx-fw-price: 700;
+  --cx-ls-price: -0.02em;
+  --cx-fs-quote: 17px;
+  --cx-lh-quote: 30px;
+  --cx-fw-quote: 400;
+  --cx-ls-quote: 0;
+  --cx-fs-lead: 18px;
+  --cx-lh-lead: 30px;
+  --cx-fw-lead: 400;
+  --cx-ls-lead: 0;
+  --cx-fs-body: 16px;
+  --cx-lh-body: 26px;
+  --cx-fw-body: 400;
+  --cx-ls-body: 0;
+  --cx-fs-small: 14px;
+  --cx-lh-small: 22px;
+  --cx-fw-small: 400;
+  --cx-ls-small: 0;
+  --cx-fs-xs: 13px;
+  --cx-lh-xs: 20px;
+  --cx-fw-xs: 400;
+  --cx-ls-xs: 0;
+  --cx-fs-caption: 12px;
+  --cx-lh-caption: 18px;
+  --cx-fw-caption: 400;
+  --cx-ls-caption: 0;
+  --cx-fs-eyebrow: 12px;
+  --cx-lh-eyebrow: 18px;
+  --cx-fw-eyebrow: 600;
+  --cx-ls-eyebrow: 0.14em;
+
+  /* space */
+  --cx-space-1: 4px;
+  --cx-space-2: 8px;
+  --cx-space-3: 12px;
+  --cx-space-4: 16px;
+  --cx-space-5: 20px;
+  --cx-space-6: 24px;
+  --cx-space-8: 32px;
+  --cx-space-10: 40px;
+  --cx-space-12: 48px;
+  --cx-space-14: 56px;
+  --cx-space-16: 64px;
+  --cx-space-18: 72px;
+  --cx-space-20: 80px;
+  --cx-space-24: 96px;
+
+  /* radius */
+  --cx-radius-sm: 8px;
+  --cx-radius-md: 12px;
+  --cx-radius-lg: 16px;
+  --cx-radius-xl: 24px;
+  --cx-radius-pill: 999px;
+
+  /* shadow */
+  --cx-shadow-sm: 0 1px 2px rgba(20, 42, 33, 0.06);
+  --cx-shadow-md: 0 12px 32px rgba(20, 42, 33, 0.08);
+  --cx-shadow-featured: 0 18px 40px rgba(20, 61, 47, 0.24);
+
+  /* layout */
+  --cx-container: 1120px;
+  --cx-gutter: 80px;
+  --cx-header-height: 72px;
+  --cx-announcement-height: 36px;
+
+  /* motion */
+  --cx-motion-fast: 160ms;
+  --cx-motion-base: 220ms;
+  --cx-motion-ease: cubic-bezier(0.2, 0, 0, 1);
+
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  /* color.dark */
+  --cx-color-bg: #0E1512;
+  --cx-color-surface: #16211C;
+  --cx-color-surface-alt: #121C17;
+  --cx-color-ink: #F0F5F1;
+  --cx-color-ink-soft: #C6D2CA;
+  --cx-color-muted: #9FAFA5;
+  --cx-color-line: #27362D;
+  --cx-color-line-strong: #3A4C41;
+  --cx-color-brand: #6FD0A8;
+  --cx-color-brand-solid: #3E9C7C;
+  --cx-color-brand-hover: #55B592;
+  --cx-color-brand-soft: #1A2C23;
+  --cx-color-brand-deep: #0F2E22;
+  --cx-color-on-brand: #07130E;
+  --cx-color-on-brand-deep: #F3F8F4;
+  --cx-color-on-brand-deep-muted: #B8CEC1;
+  --cx-color-accent: #F0B357;
+  --cx-color-accent-hover: #F7C273;
+  --cx-color-on-accent: #2B1C05;
+  --cx-color-danger: #FF8F7A;
+  --cx-color-danger-bg: #3A1D17;
+  --cx-color-focus: #7FB4FF;
+
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --cx-color-bg: #0E1512;
+    --cx-color-surface: #16211C;
+    --cx-color-surface-alt: #121C17;
+    --cx-color-ink: #F0F5F1;
+    --cx-color-ink-soft: #C6D2CA;
+    --cx-color-muted: #9FAFA5;
+    --cx-color-line: #27362D;
+    --cx-color-line-strong: #3A4C41;
+    --cx-color-brand: #6FD0A8;
+    --cx-color-brand-solid: #3E9C7C;
+    --cx-color-brand-hover: #55B592;
+    --cx-color-brand-soft: #1A2C23;
+    --cx-color-brand-deep: #0F2E22;
+    --cx-color-on-brand: #07130E;
+    --cx-color-on-brand-deep: #F3F8F4;
+    --cx-color-on-brand-deep-muted: #B8CEC1;
+    --cx-color-accent: #F0B357;
+    --cx-color-accent-hover: #F7C273;
+    --cx-color-on-accent: #2B1C05;
+    --cx-color-danger: #FF8F7A;
+    --cx-color-danger-bg: #3A1D17;
+    --cx-color-focus: #7FB4FF;
+
+    color-scheme: dark;
+  }
+}
+
+/* typography.scaleMobile（<= 767px） */
+@media (max-width: 767px) {
+  :root {
+    --cx-fs-display: 34px;
+    --cx-lh-display: 42px;
+    --cx-ls-display: -0.01em;
+    --cx-fs-h2: 26px;
+    --cx-lh-h2: 34px;
+    --cx-fs-h3: 18px;
+    --cx-lh-h3: 26px;
+    --cx-fs-price: 40px;
+    --cx-lh-price: 48px;
+    --cx-fs-quote: 16px;
+    --cx-lh-quote: 28px;
+    --cx-fs-lead: 16px;
+    --cx-lh-lead: 27px;
+    --cx-fs-body: 15px;
+    --cx-lh-body: 25px;
+    --cx-fs-small: 13px;
+    --cx-lh-small: 21px;
+    --cx-fs-xs: 12px;
+    --cx-lh-xs: 19px;
+    --cx-fs-caption: 11px;
+    --cx-lh-caption: 17px;
+    --cx-fs-eyebrow: 11px;
+    --cx-lh-eyebrow: 16px;
+    --cx-gutter: 20px;
+    --cx-header-height: 64px;
+  }
+}

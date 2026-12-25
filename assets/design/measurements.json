@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "source": "由参考成品在 Chrome 159 / macOS 以 deviceScaleFactor=1 渲染实测（DOM getBoundingClientRect + getComputedStyle）",
+    "artboardDesktop": "1280 × 3602 px（页面高度随 FAQ 展开/表单错误态变化，见 states/）",
+    "artboardMobile": "375 × 6226 px",
+    "gutterDesktop": 80,
+    "contentWidthDesktop": 1120,
+    "gutterMobile": 20
+  },
+  "desktopRects": {
+    "announcement": { "x": 0, "y": 0, "w": 1280, "h": 36 },
+    "site-header": { "x": 0, "y": 36, "w": 1280, "h": 72 },
+    "hero": { "x": 0, "y": 108, "w": 1280, "h": 364 },
+    "pricing": { "x": 0, "y": 472, "w": 1280, "h": 551 },
+    "pricing-grid": { "x": 0, "y": 520, "w": 1280, "h": 503 },
+    "plan-starter": { "x": 80, "y": 520, "w": 357, "h": 503 },
+    "plan-growth": { "x": 461, "y": 520, "w": 357, "h": 503 },
+    "plan-team": { "x": 843, "y": 520, "w": 357, "h": 503 },
+    "compare": { "x": 0, "y": 1023, "w": 1280, "h": 597 },
+    "compare-table": { "x": 81, "y": 1178, "w": 1118, "h": 441 },
+    "stories": { "x": 0, "y": 1620, "w": 1280, "h": 398 },
+    "story-card": { "x": 80, "y": 1774, "w": 357, "h": 210 },
+    "faq": { "x": 0, "y": 2018, "w": 1280, "h": 458 },
+    "faq-list": { "x": 520, "y": 2082, "w": 680, "h": 394 },
+    "demo": { "x": 0, "y": 2476, "w": 1280, "h": 788 },
+    "demo-card": { "x": 80, "y": 2540, "w": 1120, "h": 644 },
+    "demo-form": { "x": 712, "y": 2588, "w": 440, "h": 548 },
+    "site-footer": { "x": 0, "y": 3264, "w": 1280, "h": 338 }
+  },
+  "mobileRects": {
+    "announcement": { "x": 0, "y": 0, "w": 375, "h": 36 },
+    "site-header": { "x": 0, "y": 36, "w": 375, "h": 64 },
+    "hero": { "x": 0, "y": 100, "w": 375, "h": 353 },
+    "pricing": { "x": 0, "y": 453, "w": 375, "h": 1512 },
+    "plan-growth": { "x": 20, "y": 993, "w": 335, "h": 472 },
+    "compare": { "x": 0, "y": 1965, "w": 375, "h": 1319 },
+    "stories": { "x": 0, "y": 3284, "w": 375, "h": 711 },
+    "faq": { "x": 0, "y": 3995, "w": 375, "h": 602 },
+    "demo": { "x": 0, "y": 4597, "w": 375, "h": 982 },
+    "demo-form": { "x": 44, "y": 4967, "w": 287, "h": 532 },
+    "site-footer": { "x": 0, "y": 5579, "w": 375, "h": 647 }
+  },
+  "rules": {
+    "breakpoints": {
+      "desktop": ">= 1024px：三列价格卡、表格对比表、FAQ 左右两栏、预约卡左右两栏",
+      "compact": "<= 1023px：隐藏顶部文字导航与登录/头部 CTA，显示汉堡按钮；价格卡单列 max-width 560 居中、gap 28px；对比表隐藏并改为 3 张 compare-card；证言单列；FAQ 单列；预约卡单列",
+      "mobile": "<= 767px：使用 tokens.json 的 scaleMobile 字阶；容器左右 20px；价格卡内边距 24px；公告条隐藏“查看计费说明”链接；h1 在“节奏，”后换行"
+    },
+    "hero": {
+      "paddingTop": 72,
+      "eyebrow": "12px/18px, weight 600, letter-spacing 0.14em, 品牌色 #1B6B52",
+      "h1": "56px/64px, weight 700, letter-spacing -0.02em, #1C2A24, 上边距 16px",
+      "lead": "18px/30px, max-width 640px, 上边距 20px, #44544C",
+      "billingControl": "上边距 32px；外壳 padding 4px、圆角 999px、底色 #EDF1EA、边框 1px #DADFD7；选项高 40px、左右 20px、14px 600；激活项白底 + shadow-sm；保存胶囊 12px/18px 600 品牌色 on #E3EFE8",
+      "billingNote": "13px/20px, 上边距 12px, #56675E, min-height 20px（切换时高度不跳动）"
+    },
+    "planCard": {
+      "padding": 32,
+      "radius": 16,
+      "border": "1px solid #DADFD7（特色卡为 1px solid #143D2F + shadow-featured）",
+      "badge": "绝对定位 top -13px / right 24px；padding 4px 12px；圆角 999px；12px/18px 700；底色 #E9A13B、字色 #2B1C05",
+      "priceRow": "上边距 24px，固定高 56px；货币符号 24px 700；金额 48px/56px 700 tabular-nums；/月 14px",
+      "billingNote": "13px/20px min-height 20px，上边距 4px",
+      "cta": "上边距 24px，按钮高 48px，宽 100%，圆角 12px；特色卡 CTA 为琥珀色 #E9A13B 底 / #2B1C05 字，其余为白底描边",
+      "divider": "上下外边距 24px，1px；特色卡为 rgba(243,248,244,0.16)",
+      "featureList": "5 项，行高 22px，项间距 12px；图标 18px 勾，与文字间距 10px；特色卡图标为琥珀色"
+    },
+    "compareTable": {
+      "wrapperRadius": 16,
+      "headerRowHeight": 56,
+      "bodyRowHeight": 48,
+      "colWidths": "40% / 20% / 20% / 20%",
+      "featureColPaddingLeft": 24,
+      "featuredColumn": "表头与整列底色 #E3EFE8；表头文字品牌色；表头“成长”后带“推荐”胶囊（11px/17px 700，琥珀底）",
+      "rowBorder": "1px #DADFD7，仅行间（末行无）"
+    },
+    "stories": {
+      "grid": "3 列等宽，gap 24px",
+      "card": "padding 28px，radius 16，gap 20px，白底 1px 边框 + shadow-sm",
+      "quote": "17px/30px #1C2A24",
+      "avatar": "40×40 圆形，#E3EFE8 底、品牌色 14px 700 单字",
+      "note": "12px/18px #56675E，上边距 16px"
+    },
+    "faq": {
+      "layout": "左列 360px + 右列自适应 680px，列间距 80px",
+      "itemBorder": "1px #DADFD7（列表顶部有 1px 上边框，项底部 1px）",
+      "trigger": "上下内边距 20px，16px/24px 600 #1C2A24；展开时图标高亮品牌色，加号竖线 scaleY(0) 收起",
+      "panel": "14px/24px #44544C，右内边距 32px、下内边距 20px",
+      "defaultOpen": "第 1 项展开，其余收起"
+    },
+    "demo": {
+      "card": "padding 48px，radius 24，底色 #143D2F，两列 1fr / 440px，列间距 56px，shadow-featured",
+      "form": "padding 28px，radius 16，底色为当前主题 surface，白/深色均随主题；字段纵向 gap 16px",
+      "control": "高 44px，radius 8，1px #BCC8BF，padding 0 12px，14px；textarea min-height 88px padding 10px 12px",
+      "submit": "高 48px，宽 100%，radius 12，品牌绿底白字",
+      "error": "12px/18px danger 色，前置 14px 圆形“!”标记；输入框边框 danger 色并带 aria-invalid=true"
+    },
+    "footer": {
+      "padding": "56px 0 32px",
+      "grid": "1.4fr 1fr 1fr 1fr，gap 48px",
+      "borderTop": "1px #DADFD7；底栏上分隔线 1px，上边距 40px、上内边距 24px，12px/18px"
+    },
+    "states": {
+      "annual": "点击“年付”后：header note 变为“年付一次性支付 10 个月费用，可使用 12 个月。”；成长 ¥249、团队 ¥749；其下说明分别变为“年付 ¥2,990，相当于省 ¥598”“年付 ¥8,990，相当于省 ¥1,798”；起步仍为 ¥0 与“永久免费，无需绑定支付方式”。",
+      "dark": "html[data-theme=dark] 时整套颜色切换为 tokens.json 的 color.dark；主题按钮图标由月亮换成太阳，aria-pressed=true；用户的显式选择写入 localStorage['cx-theme']。",
+      "formErrors": "姓名空、邮箱 chen@、团队规模未选时，三处错误同时显示在各自字段下方，按钮上方不出现成功提示；表单卡片随错误文案增高（页高 3674px）。",
+      "faqExpanded": "任意时刻最多展开一项；点击已展开项可全部收起；aria-expanded 与面板 hidden 同步。"
+    }
+  },
+  "contrast": {
+    "standard": "WCAG 2.1 AA：正文 ≥ 4.5:1；以下为实测对比度",
+    "light": {
+      "ink on bg": 13.48,
+      "ink-soft on bg": 7.24,
+      "muted on bg": 5.42,
+      "ink on surface": 14.94,
+      "muted on surface": 6.0,
+      "brand on bg": 5.79,
+      "on-brand on brand-solid": 7.66,
+      "on-brand-deep on brand-deep": 11.24,
+      "on-brand-deep-muted on brand-deep": 7.27,
+      "on-accent on accent": 7.57,
+      "danger on bg": 5.37,
+      "danger on surface": 5.95,
+      "brand on surface": 6.42
+    },
+    "dark": {
+      "ink on bg": 16.78,
+      "ink-soft on bg": 11.87,
+      "muted on bg": 8.06,
+      "ink on surface": 15.01,
+      "muted on surface": 7.21,
+      "brand on bg": 9.93,
+      "on-brand on brand-solid": 5.64,
+      "on-brand-deep on brand-deep": 13.63,
+      "on-brand-deep-muted on brand-deep": 8.81,
+      "on-accent on accent": 8.88,
+      "danger on surface": 7.46,
+      "brand on surface": 8.88
+    }
+  }
+}

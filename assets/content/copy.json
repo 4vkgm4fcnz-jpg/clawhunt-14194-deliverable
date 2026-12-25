@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "product": "澄析 Chengxi Analytics（虚构示例产品）",
+    "page": "定价页",
+    "locale": "zh-CN",
+    "note": "全部品牌、人物、引述与数据均为虚构，仅用于设计复刻题；不含任何真实生产数据、个人信息或有效凭证。"
+  },
+  "announcement": {
+    "text": "年度方案限时优惠：年付立省 2 个月，截至 2027 年 1 月 31 日",
+    "link": "查看计费说明 →",
+    "href": "#faq"
+  },
+  "brand": { "name": "澄析", "latin": "CHENGXI", "nav": ["方案", "功能对比", "客户故事", "常见问题"], "login": "登录", "headerCta": "预约演示" },
+  "hero": {
+    "eyebrow": "定价 · PRICING",
+    "titleDesktop": "按你的节奏，为看得见的分析付费",
+    "titleMobileBreak": "按你的节奏，|为看得见的分析付费",
+    "lead": "澄析把店铺、广告与复购数据汇成一张每日看板。三档方案，从第一家店到完整团队，随时升级或降级。",
+    "billing": {
+      "monthly": "月付",
+      "annual": "年付",
+      "save": "省 2 个月",
+      "monthlyNote": "按月计费，随时取消。",
+      "annualNote": "年付一次性支付 10 个月费用，可使用 12 个月。"
+    }
+  },
+  "plans": [
+    {
+      "id": "starter",
+      "name": "起步",
+      "tagline": "个人卖家与第一家店",
+      "priceMonthly": 0,
+      "priceAnnualPerMonth": 0,
+      "annualTotal": 0,
+      "annualSaving": 0,
+      "noteMonthly": "永久免费，无需绑定支付方式",
+      "noteAnnual": "永久免费，无需绑定支付方式",
+      "cta": "免费开始",
+      "features": ["1 个店铺接入", "3 个看板", "30 天数据保留", "每日邮件摘要", "社区支持"]
+    },
+    {
+      "id": "growth",
+      "name": "成长",
+      "tagline": "正在起量的电商与内容团队",
+      "featured": true,
+      "badge": "最受欢迎",
+      "priceMonthly": 299,
+      "priceAnnualPerMonth": 249,
+      "annualTotal": 2990,
+      "annualSaving": 598,
+      "noteMonthly": "按月计费，可随时取消",
+      "noteAnnual": "年付 ¥2,990，相当于省 ¥598",
+      "cta": "开始 14 天试用",
+      "features": ["5 个店铺接入", "不限看板数量", "90 天数据保留", "自动化周报与异常提醒", "3 个团队席位"]
+    },
+    {
+      "id": "team",
+      "name": "团队",
+      "tagline": "多店铺、多角色协作的成熟团队",
+      "priceMonthly": 899,
+      "priceAnnualPerMonth": 749,
+      "annualTotal": 8990,
+      "annualSaving": 1798,
+      "noteMonthly": "按月计费，可随时取消",
+      "noteAnnual": "年付 ¥8,990，相当于省 ¥1,798",
+      "cta": "预约演示",
+      "features": ["20 个店铺接入", "365 天数据保留", "自定义权限与审批", "数据导出 API", "专属成功经理"]
+    }
+  ],
+  "compare": {
+    "eyebrow": "功能对比 · COMPARE",
+    "title": "每个方案包含什么",
+    "hint": "价格为月付口径；年付按 10 个月一次性计费。",
+    "columns": ["起步", "成长", "团队"],
+    "featuredColumnBadge": "推荐",
+    "rows": [
+      { "feature": "店铺接入数", "values": ["1 个", "5 个", "20 个"] },
+      { "feature": "看板数量", "values": ["3 个", "不限", "不限"] },
+      { "feature": "数据保留", "values": ["30 天", "90 天", "365 天"] },
+      { "feature": "团队席位", "values": ["1 个", "3 个", "10 个"] },
+      { "feature": "自动化周报", "values": [false, true, true] },
+      { "feature": "自定义权限与审批", "values": [false, false, true] },
+      { "feature": "数据导出 API", "values": [false, false, true] },
+      { "feature": "专属成功经理", "values": [false, false, true] }
+    ],
+    "notIncludedLabel": "不包含",
+    "includedLabel": "包含",
+    "mobileCards": "<= 1023px 用三张分方案卡片呈现同一组数据；包含项显示 ✓，不包含项显示 —"
+  },
+  "stories": {
+    "eyebrow": "客户故事 · STORIES",
+    "title": "小团队，也能把账算清",
+    "items": [
+      { "quote": "“以前每周一早上都在拼报表，现在打开澄析就能看到上周的复购和广告回报，例会时间缩短了一半。”", "avatar": "周", "name": "周予安", "role": "山茶杂货 · 运营负责人" },
+      { "quote": "“成长版的异常提醒帮我们提前发现了一次库存错配，大促前少亏了近两万元。”", "avatar": "林", "name": "林知夏", "role": "北岸咖啡 · 电商总监" },
+      { "quote": "“三个店铺、五个成员，权限分得清清楚楚，终于不用共用一个后台账号了。”", "avatar": "许", "name": "许亦舟", "role": "纸间文具 · 主理人" }
+    ],
+    "note": "以上人物、品牌与引述均为虚构示例，仅用于版式演示。"
+  },
+  "faq": {
+    "eyebrow": "常见问题 · FAQ",
+    "title": "关于计费与试用",
+    "intro": "没找到答案？在页面底部预约演示时留言，我们会在 1 个工作日内回复。",
+    "defaultOpen": 0,
+    "items": [
+      { "q": "可以随时更换方案吗？", "a": "可以。升级立即生效，按当前计费周期剩余天数折算差价；降级在当前计费周期结束后生效，期间数据会完整保留。" },
+      { "q": "年付如何计费？", "a": "年付一次性支付 10 个月的费用，可使用 12 个月。成长版年付 ¥2,990，团队版年付 ¥8,990，起步版永久免费。" },
+      { "q": "免费版有时间限制吗？", "a": "没有。起步版永久免费，包含 1 个店铺接入与 3 个看板，不需要绑定支付方式。" },
+      { "q": "14 天试用需要填写支付信息吗？", "a": "不需要。试用期内可使用成长版全部功能，到期后自动回到起步版，不会自动扣费。" },
+      { "q": "团队版如何添加成员与设置权限？", "a": "在「设置 → 成员」中邀请成员，并为每位成员选择管理员、编辑者或只读角色；仅管理员可以查看账单与导出数据。" }
+    ]
+  },
+  "demo": {
+    "eyebrow": "预约演示 · DEMO",
+    "title": "用你的数据，走一遍真实看板",
+    "lead": "30 分钟线上演示，我们会用你的品类举例，说明看板、周报与权限如何配置。",
+    "points": ["浏览器直接演示，无需安装任何软件", "演示后开通 14 天成长版试用", "工作日 24 小时内回复"],
+    "fields": {
+      "name": { "label": "姓名", "required": true, "placeholder": "例如：陈小澄", "error": "请填写你的姓名。" },
+      "email": { "label": "工作邮箱", "required": true, "placeholder": "name@company.com", "error": "请输入有效的工作邮箱，例如 name@company.com。" },
+      "teamSize": { "label": "团队规模", "required": true, "placeholder": "请选择团队规模", "options": ["1–3 人", "4–10 人", "11–50 人", "50 人以上"], "error": "请选择团队规模。" },
+      "note": { "label": "备注", "hint": "（选填）", "required": false, "placeholder": "想重点了解的功能或品类", "maxlength": 200 }
+    },
+    "submit": "提交预约",
+    "success": "已收到你的预约，我们会在 1 个工作日内回复。",
+    "privacy": "提交即表示同意我们通过邮件与你联系。本页为虚构演示，不会发送或保存任何数据。"
+  },
+  "footer": {
+    "about": "澄析，把店铺数据变成每天能用的结论。虚构示例产品，仅用于设计复刻演示。",
+    "columns": [
+      { "title": "产品", "links": ["方案与定价", "功能对比", "数据安全", "更新日志"] },
+      { "title": "资源", "links": ["常见问题", "客户故事", "预约演示", "帮助中心"] },
+      { "title": "公司", "links": ["关于澄析", "加入我们", "合作伙伴", "联系我们"] }
+    ],
+    "copyright": "© 2026 澄析科技（虚构示例）· 本页所有品牌、人物与数据均为虚构，仅用于设计复刻演示。",
+    "legal": ["隐私政策", "服务条款"]
+  }
+}
